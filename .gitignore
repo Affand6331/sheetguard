@@ -1,0 +1,40 @@
+# ==============================================================================
+# SheetGuard — Strict Data Privacy .gitignore
+# NEVER commit real Excel/CSV data, audit reports, or local DuckDB databases.
+# ==============================================================================
+
+# Real spreadsheets & exports
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+*.ods
+*.csv
+*.tsv
+
+# Local databases & run artifacts
+*.duckdb
+*.duckdb.wal
+*.db
+hasil_audit/
+output/
+runs/
+checkpoints/
+samples_generated/
+
+# Python / uv / pytest
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Secrets & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
