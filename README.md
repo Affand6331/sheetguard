@@ -156,10 +156,6 @@ Drop `AGENTS.md` and `skills/sheetguard/SKILL.md` into your project so coding ag
 
 Zero real datasets live in this repository. Sample workbooks are generated on the fly with fictional records, and `.gitignore` blocks `*.xlsx`, `*.xls`, `*.xlsb`, `*.ods`, `*.csv`, and `*.duckdb` so real spreadsheets never slip into a commit.
 
-## Recommended GitHub Topics (SEO)
-
-`excel` · `xlsx` · `excel-audit` · `reconciliation` · `python-calamine` · `duckdb` · `openpyxl` · `data-quality` · `raw-data` · `financial-audit` · `agent-skill` · `ai-agents`
-
 ## License
 
 Released under the [MIT License](./LICENSE).
